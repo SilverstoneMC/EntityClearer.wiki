@@ -1,3 +1,3 @@
 [Commands & Permissions](Commands-&-Permissions)
 
-[PlaceholderAPI placeholders](https://wiki.placeholderapi.com/users/placeholder-list/#entityclearer)
+[PlaceholderAPI Placeholders](https://wiki.placeholderapi.com/users/placeholder-list/#entityclearer)

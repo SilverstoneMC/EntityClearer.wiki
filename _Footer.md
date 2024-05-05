@@ -1,1 +1,1 @@
-[![Discord](https://img.shields.io/discord/455919765999976461?color=%237289DA&label=discord&logo=Discord&logoColor=white&style=for-the-badge)](https://discord.gg/4wRHMyrTgv)
+[![Discord](https://img.shields.io/discord/390942438061113344?color=%237289DA&label=discord&logo=Discord&logoColor=white&style=for-the-badge)](https://discord.gg/4wRHMyrTgv)

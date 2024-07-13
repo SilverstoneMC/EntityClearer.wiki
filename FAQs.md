@@ -1,8 +1,8 @@
-# Can I use this to remove dropped items?
-Yes, but use Paper's alternate item despawn rates if you want items to despawn faster. Plugins in general shouldn't be used to remove dropped items as it's more inefficient than just letting them despawn naturally. While EntityClearer does have the ability to remove dropped items, I highly advise against removing them as they rarely cause server lag and it's often more annoying to the players than anything.
-
 # My entities aren't being cleared!
 By default, the plugin will only remove entities that are in groups of 15 or more. This is to prevent natural mobs from simply spawning right back causing more lag than necessary, although it can be changed in the config.
+
+# Can I use this to remove dropped items?
+Yes, but use Paper's alternate item despawn rates if you want items to despawn faster. Plugins in general shouldn't be used to remove dropped items as it's more inefficient than just letting them despawn naturally. While EntityClearer does have the ability to remove dropped items, I highly advise against removing them as they rarely cause server lag and it's often more annoying to the players than anything.
 
 # Does this plugin work on hybrid servers?
 It might, but it might not. Regardless, I will not provide support for issues with the plugin running on a hybrid server.

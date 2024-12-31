@@ -19,4 +19,5 @@ entityclearer.reload | Allows using the `/entityclearer reload` command | OP
 entityclearer.removalnotifs.actionbar | Receive actionbar messages | True
 entityclearer.removalnotifs.chat | Receive chat messages | True
 entityclearer.removalnotifs.sound | Receive sounds | True
+entityclearer.removalnotifs.title | Receive title/subtitle messages | True
 entityclearer.updatenotifs | Notifications when there is an update available | OP

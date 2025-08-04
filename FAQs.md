@@ -5,4 +5,4 @@ By default, the plugin will only remove entities that are in groups of 15 or mor
 Yes, but use Paper's alternate item despawn rates if you want items to despawn faster. Plugins like this shouldn't be used to remove dropped items as it would likely be more inefficient than just letting them despawn naturally. While EntityClearer does have the ability to remove dropped items, I highly advise against removing them as they rarely cause any significant amount of server lag (especially compared to mobs) and it's often more annoying to the players than anything.
 
 # Does this plugin work on hybrid servers or special forks?
-It might, but it might not. Regardless, support will not be provided for issues with the plugin running on a hybrid server or customized fork. Only Spigot and Paper are officially supported.
+It might, but it might not. Regardless, support will not be provided for issues with the plugin running on a hybrid server or customized fork. Only Paper is officially supported.
